@@ -1,0 +1,140 @@
+
+/* IMPORT MAIN CSS */
+@import url('index.css');
+
+
+/* PAGE HERO */
+.page-hero {
+    min-height: 440px;
+    padding: 110px 12%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background:
+        linear-gradient(90deg, #171714ed, #17171470),
+        url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85')
+        center / cover;
+}
+
+
+/* PAGE HERO TITLE */
+.page-hero h1 {
+    font: 500 clamp(52px, 6vw, 78px) / 1.1 'Playfair Display';
+    margin: 15px 0;
+}
+
+
+/* GOLD TEXT */
+.page-hero h1 em,
+.about-text h2 em {
+    color: var(--gold);
+}
+
+
+/* PAGE HERO DESCRIPTION */
+.page-hero > p:last-child {
+    max-width: 430px;
+    color: #c6c0b5;
+    line-height: 1.8;
+}
+
+
+/* ABOUT LAYOUT */
+.about-layout {
+    padding: 110px 12%;
+
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 9%;
+
+    align-items: center;
+}
+
+
+/* ABOUT PHOTO */
+.about-photo img {
+    width: 100%;
+    height: 560px;
+    object-fit: cover;
+}
+
+
+/* ABOUT TEXT TITLE */
+.about-text h2 {
+    font: 500 clamp(36px, 4vw, 52px) / 1.2 'Playfair Display';
+    margin: 22px 0;
+}
+
+
+/* ABOUT TEXT PARAGRAPHS */
+.about-text > p:not(.eyebrow) {
+    color: var(--muted);
+    line-height: 2;
+    font-size: 14px;
+}
+
+
+/* VALUES SECTION */
+.values {
+    padding: 65px 12% 100px;
+
+    background: var(--panel);
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+
+
+/* VALUES NUMBER */
+.values span {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* VALUES TITLE */
+.values h3 {
+    font: 500 27px 'Playfair Display';
+    margin: 18px 0 8px;
+}
+
+
+/* VALUES DESCRIPTION */
+.values p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 700px) {
+
+    .page-hero {
+        padding: 80px 7%;
+        min-height: 380px;
+    }
+
+    .about-layout {
+        padding: 70px 7%;
+
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-photo img {
+        height: 380px;
+    }
+
+    .values {
+        padding: 60px 7%;
+
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+}

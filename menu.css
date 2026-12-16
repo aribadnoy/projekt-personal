@@ -1,0 +1,229 @@
+
+/* ========================================
+   IMPORT MAIN CSS
+======================================== */
+
+@import url('index.css');
+
+
+/* ========================================
+   PAGE HERO
+======================================== */
+
+.page-hero {
+    min-height: 400px;
+    padding: 100px 12%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    background:
+        linear-gradient(90deg, #171714ed, #17171470),
+        url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85')
+        center / cover;
+}
+
+
+/* PAGE HERO TITLE */
+.page-hero h1 {
+    font: 500 clamp(52px, 6vw, 78px) / 1.1 'Playfair Display';
+    margin: 15px 0;
+}
+
+
+/* GOLD TEXT */
+.page-hero h1 em {
+    color: var(--gold);
+}
+
+
+/* PAGE HERO DESCRIPTION */
+.page-hero > p:last-child {
+    color: #c6c0b5;
+}
+
+
+/* ========================================
+   COLLECTION SECTION
+======================================== */
+
+.collection {
+    padding: 90px 9% 110px;
+}
+
+
+/* COLLECTION INTRO */
+.collection-intro {
+    text-align: center;
+
+    max-width: 580px;
+    margin: 0 auto 55px;
+}
+
+
+/* COLLECTION TITLE */
+.collection-intro h2 {
+    font: 500 46px 'Playfair Display';
+    margin: 18px 0;
+}
+
+
+/* COLLECTION TITLE GOLD */
+.collection-intro h2 em {
+    color: var(--gold);
+}
+
+
+/* COLLECTION DESCRIPTION */
+.collection-intro > p:last-child,
+.products p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   PRODUCTS GRID
+======================================== */
+
+.products {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px 28px;
+}
+
+
+/* PRODUCT CARD */
+.products article {
+    background: var(--panel);
+}
+
+
+/* PRODUCT IMAGE */
+.products img {
+    width: 100%;
+    height: 340px;
+
+    object-fit: cover;
+    display: block;
+
+    filter: brightness(.88);
+    transition: .4s;
+}
+
+
+/* PRODUCT IMAGE HOVER */
+.products article:hover img {
+    filter: brightness(1);
+}
+
+
+/* PRODUCT CONTENT */
+.products article div {
+    padding: 24px 27px 27px;
+}
+
+
+/* PRODUCT CATEGORY */
+.products span {
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+}
+
+
+/* PRODUCT TITLE */
+.products h3 {
+    font: 500 29px 'Playfair Display';
+    margin: 12px 0 5px;
+}
+
+
+/* ========================================
+   COLLECTION CTA
+======================================== */
+
+.collection-cta {
+    text-align: center;
+
+    background: var(--panel);
+
+    padding: 75px 20px;
+}
+
+
+/* CTA TITLE */
+.collection-cta h2 {
+    font: 500 40px 'Playfair Display';
+    margin: 0 0 12px;
+}
+
+
+/* CTA DESCRIPTION */
+.collection-cta p {
+    color: var(--muted);
+    margin-bottom: 28px;
+}
+
+
+/* CTA BUTTON */
+.btn-gold {
+    background: var(--gold);
+    color: #171714;
+
+    padding: 16px 23px;
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+
+    display: inline-block;
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 650px) {
+
+    /* PAGE HERO */
+    .page-hero {
+        padding: 75px 7%;
+        min-height: 350px;
+    }
+
+
+    /* COLLECTION */
+    .collection {
+        padding: 70px 6%;
+    }
+
+
+    /* COLLECTION TITLE */
+    .collection-intro h2 {
+        font-size: 38px;
+    }
+
+
+    /* PRODUCTS GRID */
+    .products {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+
+    /* PRODUCT IMAGE */
+    .products img {
+        height: 300px;
+    }
+
+
+    /* COLLECTION CTA */
+    .collection-cta h2 {
+        font-size: 33px;
+    }
+
+}
